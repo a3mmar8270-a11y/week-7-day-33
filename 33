@@ -1,0 +1,12 @@
+import pandas as pd
+import seaborn as sns
+import matplotlib.pyplot as plt
+
+df = pd.read_csv("data/day33_corr.csv")
+
+corr_matrix = df.corr()
+
+print(corr_matrix)
+
+sns.heatmap(corr_matrix, annot=True)
+plt.show()
